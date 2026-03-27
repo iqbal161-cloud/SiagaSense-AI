@@ -1,0 +1,10 @@
+# Node
+node_modules/
+build/
+
+# Python
+venv/
+__pycache__/
+
+# Env
+.env
